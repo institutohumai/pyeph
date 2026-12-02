@@ -139,7 +139,7 @@ class Poverty(Calculator):
         base_df = self.generate_base_df(eph, self.basket, self.equivalent_adult)
         household_df = base_df.copy()
         household_df = household_df[
-            [self.VAR_EPH_HOGAR, self.VAR_EPH_PONDERADOR_INGRESO, self.VAR_STATUS]].drop_duplicates()
+            [self.VAR_EPH_HOGAR, self.VAR_EPH_NRO_HOGAR, self.VAR_EPH_PONDERADOR_INGRESO, self.VAR_STATUS]].drop_duplicates(subset=[self.VAR_EPH_HOGAR, self.VAR_EPH_NRO_HOGAR])
         household_rate = self.distribution(household_df, self.VAR_EPH_PONDERADOR_INGRESO, [self.VAR_STATUS])
         household_rate = self.get_pivot_df(household_rate, '%', False)
         household_quantity = household_df.groupby(by=self.VAR_STATUS)[self.VAR_EPH_PONDERADOR_INGRESO].sum()
