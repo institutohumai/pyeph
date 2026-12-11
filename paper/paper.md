@@ -6,18 +6,19 @@ tags:
   - argentina
   - social-science
   - statistics
-date: 2026-12-10
+date: 10 December 2026
 bibliography: paper.bib
 authors:
   - name: Carolina Trogliero
-    affiliation: Instituto Humai
+    affiliation: "1"
   - name: Mariano Valdez
-    affiliation: Instituto Humai
-  - name: Maria Gaska
-    affiliation: Instituto Humai
-corresponding_author:
-  name: Mariano Valdez
-  affiliation: Instituto Humai
+    affiliation: "1"
+    corresponding: true
+  - name: Maria Frances Gaska
+    affiliation: "1"
+affiliations:
+  - name: Instituto Humai, Argentina
+    index: 1
 ---
 
 ## Summary
@@ -42,7 +43,7 @@ PyEPH was developed as a separate library rather than a contribution to the R pa
 
 Relative to the R alternative, PyEPH contributes two capabilities that are central for many users in this ecosystem. First, it includes Python implementations of official poverty-related components used in local analysis workflows, including poverty lines inputs and equivalent-adult based transformations aligned with documented methods [@indec2016metodologia]. Second, it includes a comparability bridge for EPH bases from different periods, exposed as reusable tooling inside the package, to support longitudinal and cross-period workflows without rebuilding harmonization logic in each project.
 
-In addition, the package has been used together with standardized storage practices for EPH microdata in companion workflows, reducing repeated extraction and restructuring costs when teams collaborate across repositories.
+In addition, the package is designed to work with `pyeph-data`, a companion project that provides standardized storage of EPH microdata, reducing repeated extraction and restructuring costs when teams collaborate across repositories.
 
 ## Software design
 
@@ -64,7 +65,7 @@ PyEPH currently shows early but concrete adoption signals, with no evidence of f
 
 Instead, impact is documented through measurable software and community use. PyPI reports 312 downloads in the last month and 122 in the last week (queried on 2026-12-10) [@pypistats2026]. The repository shows 21 stars, 11 forks, and six contributors with sustained commit activity since 2022 [@githubrepo2026].
 
-Adoption is also visible in educational and applied repositories. The package is used in teaching materials in `institutohumai/cursos-python` and appears in domain-specific research workflows such as `lauticouget/desercion_escolar_argentina` [@cursospython2026; @desercion2026]. The project was also presented in a dedicated SciPy LatAm 2022 talk focused on PyEPH. Dissemination through regional open science training channels, including MetaDocencia, further indicates practical uptake by Spanish-speaking data practitioners [@metadocencia2024].
+Adoption is also visible in educational and applied repositories. The package is used in teaching materials in `institutohumai/cursos-python` and appears in domain-specific research workflows such as `lauticouget/desercion_escolar_argentina` [@cursospython2026; @desercion2026]. The project was also presented in a dedicated talk at SciPy Latin America 2022 (Salta, Argentina). Dissemination through regional open science training channels, including MetaDocencia, further indicates practical uptake by Spanish-speaking data practitioners [@metadocencia2024].
 
 Taken together, these indicators describe an early-adoption phase: active technical use, integration in training and applied analysis, and community visibility, but still no traceable citation footprint in indexed scholarly literature.
 
@@ -74,8 +75,5 @@ The first draft of this manuscript was written with assistance from an AI coding
 
 ## Acknowledgements
 
-We thank the broader open source and social data communities in Argentina that maintain reusable workflows around EPH data, and the maintainers of related tooling in the R ecosystem. We also acknowledge INDEC for publishing the official survey and methodological materials that enable transparent secondary analysis [@indec2016metodologia; @indecbases].
+We thank the broader open source and social data communities in Argentina that maintain reusable workflows around EPH data, and the maintainers of related tooling in the R ecosystem. We also acknowledge INDEC for publishing the official survey and methodological materials that enable transparent secondary analysis [@indec2016metodologia; @indecbases]. This work received no specific funding.
 
-## References
-
-References are provided through `paper.bib` and cited in the text.
