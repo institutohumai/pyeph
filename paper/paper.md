@@ -64,7 +64,7 @@ PyEPH currently shows early but concrete adoption signals, with no evidence of f
 
 Instead, impact is documented through measurable software and community use. PyPI reports 312 downloads in the last month and 122 in the last week (queried on 2026-12-10) [@pypistats2026]. The repository shows 21 stars, 11 forks, and six contributors with sustained commit activity since 2022 [@githubrepo2026].
 
-Adoption is also visible in educational and applied repositories. The package is used in teaching materials in `institutohumai/cursos-python` and appears in domain-specific research workflows such as `lauticouget/desercion_escolar_argentina` [@cursospython2026; @desercion2026]. Dissemination through regional open science training channels, including MetaDocencia, further indicates practical uptake by Spanish-speaking data practitioners [@metadocencia2024].
+Adoption is also visible in educational and applied repositories. The package is used in teaching materials in `institutohumai/cursos-python` and appears in domain-specific research workflows such as `lauticouget/desercion_escolar_argentina` [@cursospython2026; @desercion2026]. The project was also presented in a dedicated SciPy LatAm 2022 talk focused on PyEPH. Dissemination through regional open science training channels, including MetaDocencia, further indicates practical uptake by Spanish-speaking data practitioners [@metadocencia2024].
 
 Taken together, these indicators describe an early-adoption phase: active technical use, integration in training and applied analysis, and community visibility, but still no traceable citation footprint in indexed scholarly literature.
 
